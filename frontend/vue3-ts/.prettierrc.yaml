@@ -1,0 +1,20 @@
+# 对象字面量花括号内侧保留空格：{ foo: bar } 而非 {foo: bar}
+bracketSpacing: true
+# 字符串统一使用单引号：'text' 而非 "text"
+singleQuote: true
+# 单参数箭头函数省略括号：x => x 而非 (x) => x
+arrowParens: avoid
+# 多行结构末尾不加尾逗号（Prettier 3 默认值是 all，这里显式关闭）
+trailingComma: none
+# 缩进使用 2 个空格
+tabWidth: 2
+# 语句末尾不加分号：const a = 1 而非 const a = 1;
+semi: false
+# HTML/Vue 模板标签有多个属性时，每个属性独占一行
+singleAttributePerLine: true
+# 忽略 HTML 空格敏感性，标签前后可自由换行而不担心影响渲染
+htmlWhitespaceSensitivity: ignore
+# Vue SFC 中 <script>/<style> 块内代码不额外缩进一层
+vueIndentScriptAndStyle: false
+# 换行符统一为 LF（\n），避免跨平台 CRLF 造成的 diff 噪音
+endOfLine: lf

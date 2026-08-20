@@ -13,13 +13,15 @@ Shared config templates for all our projects. Copy what you need, no setup requi
 
 **What's inside**
 
-templates/
-
-├── frontend/ # .prettierrc.yaml、eslint.config.js、.editorconfig、.vscode/
-
-├── node/ # eslint.config.js、.editorconfig、.gitignore
-
-└── python/ # pyproject.toml (ruff)、.gitignore
+```text
+.
+├── frontend/
+│   ├── react-ts/ # currently empty
+│   └── vue3-ts/ # .prettierrc.yaml、eslint.config.js
+├── electron/ # currently empty
+├── node/ # currently empty
+└── python/ # currently empty
+```
 
 **Usage**
 
@@ -35,13 +37,15 @@ Copy the files into your project root. That's it.
 
 **目录结构**
 
-templates/
-
-├── frontend/ # .prettierrc.yaml、eslint.config.js、.editorconfig、.vscode/
-
-├── node/ # eslint.config.js、.editorconfig、.gitignore
-
-└── python/ # pyproject.toml (ruff)、.gitignore
+```text
+.
+├── frontend/
+│   ├── react-ts/ # 当前为空
+│   └── vue3-ts/ # .prettierrc.yaml、eslint.config.js
+├── electron/ # 当前为空
+├── node/ # 当前为空
+└── python/ # 当前为空
+```
 
 **怎么用**
 
